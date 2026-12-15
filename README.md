@@ -41,7 +41,7 @@ npx playwright test --project=chromium --trace on
 
 ## Change log
 
-[ 開発環境 ] 開発・CI で使う Node.js を 24 系（24.22.1 以上）に更新
+[ 開発環境 ] 開発・CI で使う Node.js を 24 系（24.24.0 以上）に更新
 [ 開発環境 ] Node.js のバージョン指定を package.json の volta から .node-version へ移行
 
 0.2.5
