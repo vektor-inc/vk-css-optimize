@@ -42,7 +42,7 @@ jobs:
       with:
         php-version: ${{ matrix.php-versions }}
     - name: Install NPM Scripts
-      run: npm install
+      run: npm ci
     - name: Install Composer Package
       run: composer install
     - name: Install several WordPress version by wp-env.override.json
