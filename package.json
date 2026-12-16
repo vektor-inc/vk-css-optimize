@@ -3,6 +3,9 @@
     "@wordpress/env": "^12.2.0",
 	 "npm-check-updates": "^17.1.1"
   },
+  "allowScripts": {
+    "fs-ext-extra-prebuilt": false
+  },
   "scripts": {
     "wp-env": "wp-env",
 	"update": "ncu -u && rm -rf node_modules package-lock.json && npm install",
